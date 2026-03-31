@@ -82039,7 +82039,7 @@ var require_eventsource = __commonJS((exports, module) => {
 
 // node_modules/undici/index.js
 var require_undici = __commonJS((exports, module) => {
-  var __filename = "/Users/rose/project/cloud-code/claude-code-source/node_modules/undici/index.js";
+  var __filename = "/Users/rose/Downloads/claude-code-source/node_modules/undici/index.js";
   var Client = require_client();
   var Dispatcher = require_dispatcher();
   var Pool = require_pool();
@@ -93441,7 +93441,7 @@ var require_package = __commonJS((exports, module) => {
 
 // node_modules/@aws-sdk/util-user-agent-node/dist-cjs/index.js
 var require_dist_cjs41 = __commonJS((exports) => {
-  var __dirname = "/Users/rose/project/cloud-code/claude-code-source/node_modules/@aws-sdk/util-user-agent-node/dist-cjs";
+  var __dirname = "/Users/rose/Downloads/claude-code-source/node_modules/@aws-sdk/util-user-agent-node/dist-cjs";
   var node_os = __require("node:os");
   var node_process = __require("node:process");
   var utilConfigProvider = require_dist_cjs35();
@@ -169375,7 +169375,7 @@ var init_metadata = __esm(() => {
       isClaudeAiAuth: isClaudeAISubscriber(),
       version: "2.1.88",
       versionBase: getVersionBase(),
-      buildTime: "2026-03-31T11:45:26.569Z",
+      buildTime: "2026-03-31T11:54:26.979Z",
       deploymentEnvironment: env4.detectDeploymentEnvironment(),
       ...isEnvTruthy(process.env.GITHUB_ACTIONS) && {
         githubEventName: process.env.GITHUB_EVENT_NAME,
@@ -349676,7 +349676,7 @@ var require_src18 = __commonJS((exports) => {
 
 // node_modules/@grpc/grpc-js/build/src/channelz.js
 var require_channelz = __commonJS((exports) => {
-  var __dirname = "/Users/rose/project/cloud-code/claude-code-source/node_modules/@grpc/grpc-js/build/src";
+  var __dirname = "/Users/rose/Downloads/claude-code-source/node_modules/@grpc/grpc-js/build/src";
   Object.defineProperty(exports, "__esModule", { value: true });
   exports.registerChannelzSocket = exports.registerChannelzServer = exports.registerChannelzSubchannel = exports.registerChannelzChannel = exports.ChannelzCallTrackerStub = exports.ChannelzCallTracker = exports.ChannelzChildrenTrackerStub = exports.ChannelzChildrenTracker = exports.ChannelzTrace = exports.ChannelzTraceStub = undefined;
   exports.unregisterChannelzRef = unregisterChannelzRef;
@@ -355079,7 +355079,7 @@ var require_duration = __commonJS((exports) => {
 
 // node_modules/@grpc/grpc-js/build/src/orca.js
 var require_orca = __commonJS((exports) => {
-  var __dirname = "/Users/rose/project/cloud-code/claude-code-source/node_modules/@grpc/grpc-js/build/src";
+  var __dirname = "/Users/rose/Downloads/claude-code-source/node_modules/@grpc/grpc-js/build/src";
   Object.defineProperty(exports, "__esModule", { value: true });
   exports.OrcaOobMetricsSubchannelWrapper = exports.GRPC_METRICS_HEADER = exports.ServerMetricRecorder = exports.PerRequestMetricRecorder = undefined;
   exports.createOrcaClient = createOrcaClient;
@@ -457501,7 +457501,7 @@ function getAnthropicEnvMetadata() {
 function getBuildAgeMinutes() {
   if (false)
     ;
-  const buildTime = new Date("2026-03-31T11:45:26.569Z").getTime();
+  const buildTime = new Date("2026-03-31T11:54:26.979Z").getTime();
   if (isNaN(buildTime))
     return;
   return Math.floor((Date.now() - buildTime) / 60000);
@@ -550945,7 +550945,7 @@ var init_bridge_kick = __esm(() => {
 var call56 = async () => {
   return {
     type: "text",
-    value: `${"2.1.88"} (built ${"2026-03-31T11:45:26.569Z"})`
+    value: `${"2.1.88"} (built ${"2026-03-31T11:54:26.979Z"})`
   };
 }, version6, version_default;
 var init_version = __esm(() => {
@@ -645222,5 +645222,5 @@ async function main2() {
 }
 main2();
 
-//# debugId=1C3A710A32BF857164756E2164756E21
+//# debugId=D1EAD8702B2A852E64756E2164756E21
 //# sourceMappingURL=cli.js.map

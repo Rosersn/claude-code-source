@@ -5,67 +5,25 @@
 ## 效果验证
 
 ```
-$ bun dist/cli.js --version
+$ ./bun-darwin-aarch64/bun dist/cli.js --version
 2.1.88 (Claude Code)
 
-$ bun dist/cli.js --help
+$ ./bun-darwin-aarch64/bun dist/cli.js --help
 Usage: claude [options] [command] [prompt]
 Claude Code - starts an interactive session by default...
 ```
 
-## 源码还原方法
 
-```bash
-# 1. 下载 npm 包
-npm pack @anthropic-ai/claude-code --registry https://registry.npmjs.org
-
-# 2. 解压
-tar xzf anthropic-ai-claude-code-2.1.88.tgz
-
-# 3. 解析 cli.js.map，将 sourcesContent 按原始路径写出
-node -e "
-const fs = require('fs'), path = require('path');
-const map = JSON.parse(fs.readFileSync('package/cli.js.map', 'utf8'));
-const outDir = './claude-code-source';
-for (let i = 0; i < map.sources.length; i++) {
-  const content = map.sourcesContent[i];
-  if (!content) continue;
-  let relPath = map.sources[i];
-  while (relPath.startsWith('../')) relPath = relPath.slice(3);
-  const outPath = path.join(outDir, relPath);
-  fs.mkdirSync(path.dirname(outPath), { recursive: true });
-  fs.writeFileSync(outPath, content);
-}
-"
-```
-
-source map 包含 **4756** 个源文件及完整 `sourcesContent`，可无损还原所有 TypeScript/TSX 原始代码。
-
-## 构建环境搭建
-
-### 依赖
-
-| 工具 | 用途 |
-|------|------|
-| [Bun](https://bun.sh) v1.3.11 | 构建工具（源码使用 `bun:bundle` 特性） |
-| [pnpm](https://pnpm.io) v10+ | 包管理 |
-| Node.js v18+ | 运行时 |
 
 ### 安装步骤
 
 ```bash
-# 1. 安装 Bun（macOS arm64）
-curl -LO https://github.com/oven-sh/bun/releases/latest/download/bun-darwin-aarch64.zip
-unzip bun-darwin-aarch64.zip
 
-# 2. 安装依赖（pnpm + npm registry）
-pnpm install --registry https://registry.npmjs.org
+# 1. 构建
+./bun-darwin-aarch64/bun run build.ts
 
-# 3. 构建
-bun run build.ts
-
-# 4. 运行
-bun dist/cli.js --version
+# 2. 运行
+./bun-darwin-aarch64/bun run dist/cli.js
 ```
 
 ## 构建说明
