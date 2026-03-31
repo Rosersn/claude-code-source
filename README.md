@@ -18,13 +18,21 @@ Claude Code - starts an interactive session by default...
 ### 安装步骤
 
 ```bash
+# 1. 安装依赖包
+./bun-darwin-aarch64/bun install
 
-# 1. 构建
+# 2. 构建
 ./bun-darwin-aarch64/bun run build.ts
 
-# 2. 运行
+# 3. 运行
 ./bun-darwin-aarch64/bun run dist/cli.js
 ```
+
+如果第二步有失败的，可以看下具体报错是不是缺少依赖包，缺少的话直接
+```bash
+./bun-darwin-aarch64/bun add 包名
+```
+![alt text](b3528dfd7cc0288857ba44a6e46d3aa5.png)
 
 ## 构建说明
 
